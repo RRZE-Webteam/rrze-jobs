@@ -765,8 +765,6 @@ class Provider {
                 $res = __('Research & Teaching', 'rrze-jobs');
                 break;
             case 'verw':
-            case 'tech':
-            case 'it':
             case 'pflege':
             case 'arb':
             case 'n-wiss':
@@ -784,6 +782,15 @@ class Provider {
                 break;
             case 'medges':
                 $res = __('Healthcare & Medicine', 'rrze-jobs');
+                break;
+            case 'unimgt':
+                $res = __('University Management', 'rrze-jobs');
+                break;
+            case 'it':
+                $res = __('IT', 'rrze-jobs');
+                break;
+            case 'tech':
+                $res = __('Technology and Facility Management', 'rrze-jobs');
                 break;
             case 'aush':
             case 'other':

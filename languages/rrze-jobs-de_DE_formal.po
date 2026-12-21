@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2020-02-04 16:35+0000\n"
-"PO-Revision-Date: 2026-06-15 09:28+0000\n"
+"PO-Revision-Date: 2026-12-21 12:39+0000\n"
 "Language: de_DE_formal\n"
 "X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;"
 "_n_noop:1,2;_c,_nc:4c,1,2;_x:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;_ex:1,2c;"
@@ -24,20 +24,15 @@ msgstr ""
 "X-Loco-Template: languages/rrze-jobs-de_DE.po\n"
 "X-Loco-Template-Mode: PO,JSON\n"
 
-#. translators: %s: salary range
-#: includes/Provider.php:576
-msgid "Full time: %s gross per year"
-msgstr "Vollzeit: %s brutto/Jahr"
-
 #: config/config.php:157
 msgid "Accesses"
 msgstr "Zugänge"
 
-#: includes/Provider/BITE.php:1394 includes/Provider/UnivIS.php:1296
+#: includes/Provider/BITE.php:1398 includes/Provider/UnivIS.php:1296
 msgid "Afternoon times"
 msgstr "Nachmittags"
 
-#: config/config.php:36 build/index.js:1 src/edit.js:79 src/edit.js:1
+#: config/config.php:36 build/index.js:1 src/edit.js:1
 msgid "All"
 msgstr "Alle"
 
@@ -49,7 +44,7 @@ msgstr "Bewerbung"
 msgid "Application deadline"
 msgstr "Bewerbungsschluss"
 
-#: config/config.php:68 build/index.js:1 src/edit.js:107 src/edit.js:1
+#: config/config.php:68 build/index.js:1 src/edit.js:1
 msgid "Application end"
 msgstr "Bewerbungsende"
 
@@ -65,7 +60,7 @@ msgstr "Jetzt bewerben"
 msgid "As soon as possible"
 msgstr "So bald wie möglich."
 
-#: config/config.php:78 build/index.js:1 src/edit.js:116 src/edit.js:1
+#: config/config.php:78 build/index.js:1 src/edit.js:1
 msgid "Ascending"
 msgstr "aufsteigend"
 
@@ -74,7 +69,7 @@ msgstr "aufsteigend"
 msgid "Bavaria"
 msgstr "Bayern"
 
-#: config/config.php:25 build/index.js:1 src/edit.js:69 src/edit.js:1
+#: config/config.php:25 build/index.js:1 src/edit.js:1
 msgid "BITE"
 msgstr "BITE"
 
@@ -82,28 +77,28 @@ msgstr "BITE"
 msgid "BITE API Key"
 msgstr "BITE API Key"
 
-#: build/block.json src/block.json
+#: build/block.json
 msgctxt "block description"
 msgid "A block to show job offers."
 msgstr "Ein Block, der Jobangebote anzeigt."
 
-#: build/block.json src/block.json
+#: build/block.json
 msgctxt "block keyword"
 msgid "job"
 msgstr "job"
 
-#: build/block.json src/block.json
+#: build/block.json
 msgctxt "block keyword"
 msgid "jobs"
 msgstr "jobs"
 
-#: build/block.json src/block.json
+#: build/block.json
 msgctxt "block title"
 msgid "Jobs RRZE"
 msgstr ""
 "Jobs RRZE\n"
 
-#: includes/Provider/BITE.php:1392 includes/Provider/UnivIS.php:1294
+#: includes/Provider/BITE.php:1396 includes/Provider/UnivIS.php:1294
 msgid "By arrangement"
 msgstr "Nach Vereinbarung"
 
@@ -120,7 +115,7 @@ msgstr "Kontakt zur Bewerbung"
 msgid "Daily"
 msgstr "Täglich"
 
-#: includes/Provider/BITE.php:616
+#: includes/Provider/BITE.php:620
 msgctxt "Date format"
 msgid "F j, Y"
 msgstr "d.m.Y"
@@ -129,11 +124,11 @@ msgstr "d.m.Y"
 msgid "day"
 msgstr "Tag"
 
-#: config/config.php:96 build/index.js:1 src/edit.js:127 src/edit.js:1
+#: config/config.php:96 build/index.js:1 src/edit.js:1
 msgid "Default application email subject"
 msgstr "Standard-Betreff der Bewerbungs-E-Mail"
 
-#: config/config.php:89 build/index.js:1 src/edit.js:122 src/edit.js:1
+#: config/config.php:89 build/index.js:1 src/edit.js:1
 msgid "Default application link"
 msgstr "Voreingestellter Bewerbungslink"
 
@@ -233,7 +228,7 @@ msgstr "Department Sportwissenschaft und Sport"
 msgid "Department Werkstoffwissenschaften"
 msgstr "Department Werkstoffwissenschaften"
 
-#: config/config.php:79 build/index.js:1 src/edit.js:117 src/edit.js:1
+#: config/config.php:79 build/index.js:1 src/edit.js:1
 msgid "Descending"
 msgstr "absteigend"
 
@@ -280,7 +275,7 @@ msgstr "Einrichtungen, die nicht zum Universitätsklinikum Erlangen gehören"
 msgid "Embedding job offers from job portal apis via shortcode"
 msgstr "Jobangebote aus Jobportal-Schnittstellen per Shortcode einbinden"
 
-#: config/config.php:38 build/index.js:1 src/edit.js:81 src/edit.js:1
+#: config/config.php:38 build/index.js:1 src/edit.js:1
 msgid "English"
 msgstr "Englisch"
 
@@ -300,7 +295,7 @@ msgstr "Geben Sie hier die Organisations-Id aus UnivIS ein"
 msgid "Enter the Partner-ID of the Interamt-Service"
 msgstr "Geben Sie hier die Partner-ID aus dem Interamt-Service ein"
 
-#: includes/Shortcode.php:548
+#: includes/Shortcode.php:549
 msgid "Error"
 msgstr "Fehler"
 
@@ -328,7 +323,7 @@ msgstr "FAU Forschungszentren"
 msgid "FAU Kompetenzzentren"
 msgstr "FAU Kompetenzzentren"
 
-#: config/config.php:125 build/index.js:1 src/edit.js:153 src/edit.js:1
+#: config/config.php:125 build/index.js:1 src/edit.js:1
 msgid "FAU.ORG Number"
 msgstr "FAU.ORG-Nummer"
 
@@ -336,11 +331,11 @@ msgstr "FAU.ORG-Nummer"
 msgid "FB Rechtsw."
 msgstr "FB Rechtsw."
 
-#: build/index.js:1 src/edit.js:63 src/edit.js:1
+#: build/index.js:1 src/edit.js:1
 msgid "Filter"
 msgstr "Filter"
 
-#: config/config.php:119 build/index.js:1 src/edit.js:137 src/edit.js:1
+#: config/config.php:119 build/index.js:1 src/edit.js:1
 msgid "Filter by occupationalCategory"
 msgstr "Filter nach occupationalCategory"
 
@@ -365,7 +360,12 @@ msgstr "Freitag"
 msgid "Full time"
 msgstr "Vollzeit"
 
-#: config/config.php:37 build/index.js:1 src/edit.js:80 src/edit.js:1
+#. translators: %s: salary range
+#: includes/Provider.php:576
+msgid "Full time: %s gross per year"
+msgstr "Vollzeit: %s brutto/Jahr"
+
+#: config/config.php:37 build/index.js:1 src/edit.js:1
 msgid "German"
 msgstr "Deutsch"
 
@@ -377,7 +377,7 @@ msgstr "deutsch"
 msgid "Graduiertenzentrum der FAU"
 msgstr "Graduiertenzentrum der FAU"
 
-#: build/index.js:1 src/edit.js:142 src/edit.js:1
+#: includes/Provider.php:784 build/index.js:1 src/edit.js:1
 msgid "Healthcare & Medicine"
 msgstr "Medizin & Gesundheit"
 
@@ -622,7 +622,7 @@ msgstr "Institut für Zelluläre und Molekulare Physiologie"
 msgid "Institut und Poliklinik für Arbeits-, Sozial- und Umweltmedizin"
 msgstr "Institut und Poliklinik für Arbeits-, Sozial- und Umweltmedizin"
 
-#: config/config.php:26 build/index.js:1 src/edit.js:70 src/edit.js:1
+#: config/config.php:26 build/index.js:1 src/edit.js:1
 msgid "Interamt"
 msgstr "Interamt"
 
@@ -673,7 +673,7 @@ msgstr "Ungültiger Provider"
 msgid "Invalid provider."
 msgstr "Ungültiger Provider."
 
-#: build/index.js:1 src/edit.js:143 src/edit.js:1
+#: includes/Provider.php:790 build/index.js:1 src/edit.js:1
 msgid "IT"
 msgstr "IT"
 
@@ -681,7 +681,7 @@ msgstr "IT"
 msgid "Job Benefits"
 msgstr "Wir bieten"
 
-#: config/config.php:53 build/index.js:1 src/edit.js:91 src/edit.js:1
+#: config/config.php:53 build/index.js:1 src/edit.js:1
 msgid "Job ID (0 = all)"
 msgstr "Job ID (0 = alle)"
 
@@ -693,7 +693,7 @@ msgstr "Stellenhinweise vom Job-Provider"
 msgid "Job offer"
 msgstr "Stellenangebot"
 
-#: config/config.php:69 build/index.js:1 src/edit.js:108 src/edit.js:1
+#: config/config.php:69 build/index.js:1 src/edit.js:1
 msgid "Job start"
 msgstr "Besetzung zum"
 
@@ -701,7 +701,7 @@ msgstr "Besetzung zum"
 msgid "Job start date"
 msgstr "Einstellungstermin"
 
-#: config/config.php:66 build/index.js:1 src/edit.js:106 src/edit.js:1
+#: config/config.php:66 build/index.js:1 src/edit.js:1
 msgid "Job title"
 msgstr "Titel der Stellenanzeige"
 
@@ -732,7 +732,7 @@ msgstr "Klinisch-Molekularbiologisches Forschungszentrum"
 msgid "Label for"
 msgstr "Bezeichnung für"
 
-#: config/config.php:41 build/index.js:1 src/edit.js:76 src/edit.js:1
+#: config/config.php:41 build/index.js:1 src/edit.js:1
 msgid "Language"
 msgstr "Sprache"
 
@@ -744,7 +744,7 @@ msgstr "Layout"
 msgid "Limitation"
 msgstr "Befristung"
 
-#: includes/Provider/BITE.php:1367 includes/Provider/UnivIS.php:1286
+#: includes/Provider/BITE.php:1371 includes/Provider/UnivIS.php:1286
 msgid "Limited research project"
 msgstr "Befristetes Forschungsvorhaben"
 
@@ -752,11 +752,11 @@ msgstr "Befristetes Forschungsvorhaben"
 msgid "Location"
 msgstr "Ort"
 
-#: includes/Provider/BITE.php:1365 includes/Provider/UnivIS.php:1282
+#: includes/Provider/BITE.php:1369 includes/Provider/UnivIS.php:1282
 msgid "Maternity leave replacement"
 msgstr "Mutterschutzvertretung"
 
-#: includes/Provider/BITE.php:1366 includes/Provider/UnivIS.php:1284
+#: includes/Provider/BITE.php:1370 includes/Provider/UnivIS.php:1284
 msgid "Maternity/parental leave replacement"
 msgstr "Mutterschutz- / Elternzeitvertretung"
 
@@ -784,7 +784,7 @@ msgstr "Monat"
 msgid "months"
 msgstr "Monate"
 
-#: includes/Provider/BITE.php:1393 includes/Provider/UnivIS.php:1295
+#: includes/Provider/BITE.php:1397 includes/Provider/UnivIS.php:1295
 msgid "Morning times"
 msgstr "Vormittags"
 
@@ -800,7 +800,7 @@ msgstr "Naturwissenschaftliche Fakultät"
 msgid "Necessary qualifications"
 msgstr "Notwendige Qualifikationen"
 
-#: config/config.php:116 build/index.js:1 src/edit.js:148 src/edit.js:1
+#: config/config.php:116 build/index.js:1 src/edit.js:1
 msgid "No filter"
 msgstr "Kein Filter"
 
@@ -816,7 +816,7 @@ msgstr "Keine offenen Stellen gefunden"
 msgid "Notice"
 msgstr "Anmerkung"
 
-#: config/config.php:60 build/index.js:1 src/edit.js:97 src/edit.js:1
+#: config/config.php:60 build/index.js:1 src/edit.js:1
 msgid "Number of job offers"
 msgstr "Anzahl an Stellenanzeigen"
 
@@ -832,20 +832,20 @@ msgstr "Sonstige optionale Qualifikationen"
 msgid "Optional experiences"
 msgstr "Sonstige optionale Qualifikationen"
 
-#: config/config.php:82 build/index.js:1 src/edit.js:113 src/edit.js:1
+#: config/config.php:82 build/index.js:1 src/edit.js:1
 msgid "Order"
 msgstr "Sortierung"
 
-#: config/config.php:72 build/index.js:1 src/edit.js:103 src/edit.js:1
+#: config/config.php:72 build/index.js:1 src/edit.js:1
 msgid "Order by"
 msgstr "Sortieren nach"
 
-#: config/config.php:47 build/index.js:1 src/edit.js:86 src/edit.js:1
+#: config/config.php:47 build/index.js:1 src/edit.js:1
 msgid "OrgID(s)"
 msgstr "OrgID(s)"
 
-#: config/config.php:115 includes/Provider.php:786 includes/Provider.php:790
-#: build/index.js:1 src/edit.js:147 src/edit.js:1
+#: config/config.php:115 includes/Provider.php:797 includes/Provider.php:801
+#: build/index.js:1 src/edit.js:1
 msgid "Other"
 msgstr "Andere"
 
@@ -874,16 +874,16 @@ msgstr "Unbefristete Anstellung"
 msgid "Philosophische Fakultät und Fachbereich Theologie"
 msgstr "Philosophische Fakultät und Fachbereich Theologie"
 
-#: config/config.php:114 includes/Provider.php:782 build/index.js:1
-#: src/edit.js:146 src/edit.js:1
+#: config/config.php:114 includes/Provider.php:781 build/index.js:1
+#: src/edit.js:1
 msgid "Professorships"
 msgstr "Professur"
 
-#: includes/Provider/BITE.php:1368
+#: includes/Provider/BITE.php:1372
 msgid "Project"
 msgstr "Projekt"
 
-#: config/config.php:30 build/index.js:1 src/edit.js:66 src/edit.js:1
+#: config/config.php:30 build/index.js:1 src/edit.js:1
 msgid "Provider"
 msgstr "Provider"
 
@@ -907,7 +907,7 @@ msgstr "Regionales Rechenzentrum Erlangen"
 msgid "Release date"
 msgstr "Veröffentlichungsdatum"
 
-#: includes/Provider/BITE.php:1364 includes/Provider/UnivIS.php:1280
+#: includes/Provider/BITE.php:1368 includes/Provider/UnivIS.php:1280
 msgid "Replacement"
 msgstr "Vertretung"
 
@@ -916,7 +916,7 @@ msgid "Required hosts for internal jobs"
 msgstr "Notwendige Hosts zur von internen Stellenangeboten "
 
 #: config/config.php:110 includes/Provider.php:765 build/index.js:1
-#: src/edit.js:140 src/edit.js:1
+#: src/edit.js:1
 msgid "Research & Teaching"
 msgstr "Forschung & Lehre"
 
@@ -946,11 +946,11 @@ msgstr "Schichtdienst"
 msgid "Show Errors and not found messages"
 msgstr "Zeige Fehlermeldungen und Nicht gefunden-Meldungen"
 
-#: config/config.php:101 build/index.js:1 src/edit.js:132 src/edit.js:1
+#: config/config.php:101 build/index.js:1 src/edit.js:1
 msgid "Show only links to BITE"
 msgstr "Nur Links zu B-ITE anzeigen"
 
-#: includes/Provider/BITE.php:1369 includes/Provider/UnivIS.php:1288
+#: includes/Provider/BITE.php:1373 includes/Provider/UnivIS.php:1288
 msgid "Sickness replacement"
 msgstr "Krankheitsvertretung"
 
@@ -958,8 +958,8 @@ msgstr "Krankheitsvertretung"
 msgid "Static Textentries below each job offer"
 msgstr "Statische Texteinträge unter den Stellenanzeigen"
 
-#: config/config.php:113 includes/Provider.php:779 build/index.js:1
-#: src/edit.js:145 src/edit.js:1
+#: config/config.php:113 includes/Provider.php:778 build/index.js:1
+#: src/edit.js:1
 msgid "Student assistants"
 msgstr "Studentische Hilfskräfte"
 
@@ -975,12 +975,16 @@ msgstr "Ergänzende Hinweise"
 msgid "Technische Fakultät"
 msgstr "Technische Fakultät"
 
-#: config/config.php:111 includes/Provider.php:772 build/index.js:1
-#: src/edit.js:141 src/edit.js:1
+#: config/config.php:111 includes/Provider.php:771 build/index.js:1
+#: src/edit.js:1
 msgid "Technology & Administration"
 msgstr "Technik & Verwaltung"
 
-#: includes/Provider/BITE.php:1320 includes/Provider/UnivIS.php:1272
+#: includes/Provider.php:793
+msgid "Technology and Facility Management"
+msgstr "Technik, Gebäude- u. Facilitymanagement"
+
+#: includes/Provider/BITE.php:1324 includes/Provider/UnivIS.php:1272
 msgid "temporary"
 msgstr "befristet"
 
@@ -993,7 +997,7 @@ msgstr "Befristete Anstellung"
 msgid "Temporary employment until"
 msgstr "Befristete Anstellung bis zum"
 
-#: includes/Provider/BITE.php:1370 includes/Provider/UnivIS.php:1290
+#: includes/Provider/BITE.php:1374 includes/Provider/UnivIS.php:1290
 msgid "Temporary officials"
 msgstr "Beamtenschaft auf Zeit"
 
@@ -1019,7 +1023,7 @@ msgstr ""
 "Der Server verwendet WordPress in der Version %1$s. Das Plugin verlangt "
 "mindestens WordPress Version %2$s."
 
-#: includes/Shortcode.php:308 includes/Shortcode.php:387
+#: includes/Shortcode.php:308 includes/Shortcode.php:388
 msgid "This is an internal job offer, accessible from FAU network only."
 msgstr ""
 "Diese Stellenanzeige ist intern und nur aus dem Netzwerk der FAU sichtbar."
@@ -1067,8 +1071,8 @@ msgstr "Donnerstag"
 msgid "Title"
 msgstr "Titel"
 
-#: config/config.php:112 includes/Provider.php:775 build/index.js:1
-#: src/edit.js:144 src/edit.js:1
+#: config/config.php:112 includes/Provider.php:774 build/index.js:1
+#: src/edit.js:1
 msgid "Trainee"
 msgstr "Auszubildende"
 
@@ -1080,11 +1084,15 @@ msgstr "Behandle Website-Administratoren wie normale Seitenbesucher"
 msgid "Tuesday"
 msgstr "Dienstag"
 
+#: includes/Provider.php:787
+msgid "University Management"
+msgstr "Universitätsmanagement"
+
 #: includes/OrgData.php:119
 msgid "Universitätsbibliothek"
 msgstr "Universitätsbibliothek"
 
-#: config/config.php:27 build/index.js:1 src/edit.js:71 src/edit.js:1
+#: config/config.php:27 build/index.js:1 src/edit.js:1
 msgid "UnivIS"
 msgstr "UnivIS"
 
@@ -1092,7 +1100,7 @@ msgstr "UnivIS"
 msgid "UnivIS OrgId"
 msgstr "UnivIS OrgId"
 
-#: includes/Provider/BITE.php:1319 includes/Provider/UnivIS.php:1271
+#: includes/Provider/BITE.php:1323 includes/Provider/UnivIS.php:1271
 msgid "unlimited"
 msgstr "unbefristet"
 
